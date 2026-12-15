@@ -2,4 +2,4 @@
 
 ## Reporting a Vulnerability
 
-Please visit https://bugcrowd.com/foxycart for details on reporting security issues. Thanks!
+Please visit https://www.foxy.io/security-contact for details on reporting security issues. Thanks!
